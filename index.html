@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Salva · Desarrollador DAM</title>
+<title>Salvador Fuentes · Automatización con IA</title>
 
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -55,24 +55,24 @@ nav{
 .hero-eyebrow{
   font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);
   margin-bottom:1.5rem;
-  opacity:0;animation:up 0.7s 0.1s cubic-bezier(.22,1,.36,1) forwards;
+  animation:up 0.7s 0.1s cubic-bezier(.22,1,.36,1) backwards;
 }
 .hero h1{
   font-family:var(--head);font-size:clamp(2.2rem,6vw,5rem);
   font-weight:800;line-height:0.95;letter-spacing:-0.04em;
   margin-bottom:1.5rem;
-  opacity:0;animation:up 0.7s 0.25s cubic-bezier(.22,1,.36,1) forwards;
+  animation:up 0.7s 0.25s cubic-bezier(.22,1,.36,1) backwards;
 }
 .hero h1 .line2{color:transparent;-webkit-text-stroke:1px var(--accent);display:block}
 .hero h1 .line3{color:var(--accent);display:block}
 .hero-sub{
   font-size:0.9rem;color:var(--muted2);max-width:520px;margin-bottom:3rem;
-  opacity:0;animation:up 0.7s 0.4s cubic-bezier(.22,1,.36,1) forwards;
+  animation:up 0.7s 0.4s cubic-bezier(.22,1,.36,1) backwards;
 }
 .hero-sub strong{color:var(--text)}
 .ctas{
   display:flex;gap:1rem;flex-wrap:wrap;
-  opacity:0;animation:up 0.7s 0.55s cubic-bezier(.22,1,.36,1) forwards;
+  animation:up 0.7s 0.55s cubic-bezier(.22,1,.36,1) backwards;
 }
 .btn{
   font-family:var(--mono);font-size:0.78rem;letter-spacing:0.05em;
@@ -87,7 +87,7 @@ nav{
 /* HERO DECO */
 .hero-deco{
   position:absolute;right:0;top:50%;transform:translateY(-50%);
-  opacity:0;animation:fadein 1.5s 0.8s forwards;
+  animation:fadein 1.5s 0.8s backwards;
 }
 .hero-deco svg{width:340px;height:340px}
 
@@ -96,7 +96,7 @@ nav{
   position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);
   font-size:0.65rem;color:var(--muted);letter-spacing:0.15em;text-transform:uppercase;
   display:flex;flex-direction:column;align-items:center;gap:0.5rem;
-  opacity:0;animation:fadein 1s 1.5s forwards;
+  animation:fadein 1s 1.5s backwards;
 }
 .scroll-line{width:1px;height:40px;background:linear-gradient(to bottom,var(--accent),transparent);animation:scrollline 2s 1.5s infinite}
 
@@ -234,8 +234,9 @@ footer span{color:var(--accent)}
 .float{animation:float 6s ease-in-out infinite}
 
 /* REVEAL ON SCROLL */
-.reveal{opacity:0;transform:translateY(28px);transition:opacity 0.7s cubic-bezier(.22,1,.36,1),transform 0.7s cubic-bezier(.22,1,.36,1)}
-.reveal.visible{opacity:1;transform:translateY(0)}
+.js-anim .reveal{opacity:0;transform:translateY(28px);transition:opacity 0.7s cubic-bezier(.22,1,.36,1),transform 0.7s cubic-bezier(.22,1,.36,1)}
+.js-anim .reveal.visible{opacity:1;transform:translateY(0)}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js-anim .reveal{opacity:1;transform:none}}
 
 /* CURSOR BLINK */
 .blink{animation:blink 1s step-end infinite;color:var(--accent)}
@@ -295,12 +296,12 @@ footer span{color:var(--accent)}
 
 <!-- HERO -->
 <section class="hero">
-  <p class="hero-eyebrow">// Desarrollador de Aplicaciones Multiplataforma</p>
+  <p class="hero-eyebrow">// Desarrollo web · Automatización con IA</p>
   <h1>
-    Hola, soy<span class="line2">Salvador.</span><span class="line3">DESARROLLADOR DE APLICACIONES WEB<span class="blink">_</span></span>
+    Hola, soy<span class="line2">Salvador.</span><span class="line3">DESARROLLADOR WEB Y DE AUTOMATIZACIONES CON IA<span class="blink">_</span></span>
   </h1>
   <p class="hero-sub">
-    Estudiante de <strong>DAM</strong> con pasión por el desarrollo web, la automatización de flujos de trabajo y los proyectos que resuelven problemas reales. Actualmente en prácticas en <strong>Mr. Micro Informática</strong>, Málaga.
+    Desarrollador especializado en <strong>automatización de procesos con IA</strong> y desarrollo web con WordPress y WooCommerce. Más de <strong>100 flujos en n8n</strong> en producción para e-commerce. Desde Málaga.
   </p>
   <div class="ctas">
     <a href="#proyectos" class="btn btn-fill">Ver proyectos →</a>
@@ -342,8 +343,9 @@ footer span{color:var(--accent)}
     <h2 class="sec-title reveal">Quien hay detrás<br>del teclado.</h2>
     <div class="about-grid">
       <div class="about-text reveal">
-        <p>Soy <strong>Salvador</strong>, desarrollador en formación con el ciclo de <strong>Desarrollo de Aplicaciones Multiplataforma (DAM)</strong>. Me apasiona construir cosas que funcionen de verdad: desde webs completas hasta pipelines de automatización con IA.</p>
-        <p>Actualmente realizo mis <strong>prácticas en Mr. Micro Informática</strong> en Málaga, donde he trabajado en el rediseño web de la tienda, el blog tecnológico corporativo y la automatización de publicación de contenido con n8n y la API de Anthropic/OpenAI.</p>
+        <p>Soy <strong>Salvador</strong>, desarrollador formado en <strong>Desarrollo de Aplicaciones Multiplataforma (DAM)</strong>. Me apasiona construir cosas que funcionen de verdad: desde webs completas hasta pipelines de automatización con IA.</p>
+        <p>Actualmente trabajo como <strong>desarrollador de IA y automatizaciones en Isabella Premium Group</strong>, donde he diseñado más de 100 flujos en n8n para varios e-commerce: captación de leads, sincronización entre WooCommerce y el CRM Holded, mensajes de Meta y control de stock con APIs de OpenAI.</p>
+        <p>En mis <strong>prácticas en Mr. Micro Informática</strong> trabajé en el rediseño web de la tienda, el blog tecnológico corporativo y la automatización de publicación de contenido con n8n y la API de Anthropic/OpenAI.</p>
         <p>En paralelo, estoy construyendo Málaga Camper, un proyecto emprendedor de alquiler de furgonetas camper en Málaga, donde he diseñado el sitio web completo desde cero.</p>
         <div class="skills-inline">
           <span class="pill accent">HTML/CSS</span>
@@ -351,7 +353,11 @@ footer span{color:var(--accent)}
           <span class="pill accent">Java</span>
           <span class="pill accent">Android Studio</span>
           <span class="pill">WordPress</span>
-          <span class="pill">n8n</span>
+                    <span class="pill accent">n8n</span>
+          <span class="pill accent">OpenAI API</span>
+          <span class="pill accent">Anthropic API</span>
+          <span class="pill">WooCommerce</span>
+          <span class="pill">Holded</span>
           <span class="pill">React</span>
           <span class="pill">Tailwind CSS</span>
           <span class="pill">MySQL</span>
@@ -384,8 +390,8 @@ footer span{color:var(--accent)}
         <div class="about-card">
           <div class="card-icon">💼</div>
           <div>
-            <p class="card-label">Prácticas</p>
-            <p class="card-val">Mr. Micro Informática</p>
+            <p class="card-label">Trabajo actual</p>
+            <p class="card-val">Isabella Premium Group · Desarrollador IA</p>
           </div>
         </div>
         <div class="about-card">
@@ -398,7 +404,7 @@ footer span{color:var(--accent)}
         <div class="about-card">
           <div class="card-icon">🤖</div>
           <div>
-            <p class="card-label">Interés especial</p>
+            <p class="card-label">Especialidad</p>
             <p class="card-val">Automatización con IA · n8n · APIs</p>
           </div>
         </div>
@@ -413,6 +419,27 @@ footer span{color:var(--accent)}
     <p class="eyebrow reveal">// proyectos</p>
     <h2 class="sec-title reveal">Lo que he construido.</h2>
     <div class="projects-grid">
+
+      <!-- AUTOMATIZACIONES ISABELLA -->
+      <div class="proj reveal">
+        <div class="proj-thumb thumb-n8n">⚙️</div>
+        <div class="proj-body">
+          <div class="proj-cats">
+            <span class="cat cat-green">Trabajo actual</span>
+            <span class="cat cat-purple">Automatización IA</span>
+          </div>
+          <h3 class="proj-title">+100 automatizaciones para e-commerce</h3>
+          <p class="proj-desc">Flujos en n8n en producción para VMS Horeca, Isabella Mobil Homes y Orum Events: captación de leads, sincronización de pedidos y clientes entre WooCommerce y Holded, respuesta a mensajes de Meta y control de stock con Google Sheets y OpenAI.</p>
+          <div class="proj-meta">
+            <span class="meta-tag">n8n</span>
+            <span class="meta-tag">OpenAI API</span>
+            <span class="meta-tag">WooCommerce</span>
+            <span class="meta-tag">Holded</span>
+            <span class="meta-tag">Meta API</span>
+            <span class="meta-tag">Google Sheets</span>
+          </div>
+        </div>
+      </div>
 
       <!-- LANDING MRM-SEO -->
       <div class="proj reveal">
@@ -563,8 +590,18 @@ footer span{color:var(--accent)}
       <div class="tl-item">
         <div class="tl-dot"></div>
         <div class="tl-content">
-          <p class="tl-date">2024 – Actualidad</p>
-          <p class="tl-title">Prácticas — Desarrollador</p>
+          <p class="tl-date">Agosto 2026 – Actualidad</p>
+          <p class="tl-title">Desarrollador de IA y automatizaciones</p>
+          <p class="tl-place">Isabella Premium Group</p>
+          <p class="tl-desc">Más de 100 flujos en n8n para tres e-commerce: leads, sincronización WooCommerce y Holded, mensajes de Meta y stock, con APIs de OpenAI. Auditoría técnica y SEO de webs WordPress/WooCommerce (redirecciones, hreflang con WPML, sitemaps).</p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <p class="tl-date">Marzo 2026 – Junio 2026</p>
+          <p class="tl-title">Prácticas — Desarrollador web</p>
           <p class="tl-place">Mr. Micro Informática · Málaga</p>
           <p class="tl-desc">Desarrollo y mantenimiento de la tienda online (WooCommerce), blog corporativo con pipeline de IA (n8n + Anthropic API + WordPress REST API), y automatización de flujos de publicación de contenido con control de duplicados via Google Sheets.</p>
         </div>
@@ -573,7 +610,7 @@ footer span{color:var(--accent)}
       <div class="tl-item">
         <div class="tl-dot"></div>
         <div class="tl-content">
-          <p class="tl-date">2024 – Actualidad</p>
+          <p class="tl-date">Proyecto propio</p>
           <p class="tl-title">Fundador & Desarrollador</p>
           <p class="tl-place">Málaga Camper · Proyecto propio</p>
           <p class="tl-desc">Diseño y desarrollo web completo para servicio de alquiler de furgonetas camper. Desde la identidad de marca y naming (más de 200 alternativas evaluadas) hasta implementación de sistema de reservas online, galería lightbox y SEO.</p>
@@ -583,9 +620,9 @@ footer span{color:var(--accent)}
       <div class="tl-item">
         <div class="tl-dot purple"></div>
         <div class="tl-content">
-          <p class="tl-date">2023 – Actualidad</p>
+          <p class="tl-date">2024 – 2026</p>
           <p class="tl-title">Ciclo Formativo Grado Superior</p>
-          <p class="tl-place purple">DAM · Desarrollo de Aplicaciones Multiplataforma</p>
+          <p class="tl-place purple">DAM · Desarrollo de Aplicaciones Multiplataforma · CESUR</p>
           <p class="tl-desc">Programación Java, Android Studio (MediaPlayer, sockets SSL), diseño de bases de datos (Data Mart, MySQL), desarrollo web y despliegue de aplicaciones multiplataforma. Proyectos finales entregados como documentación técnica profesional.</p>
         </div>
       </div>
@@ -600,34 +637,34 @@ footer span{color:var(--accent)}
     <div class="contact-inner reveal">
       <p class="eyebrow">// contacto</p>
       <h2 class="sec-title">¿Hablamos?</h2>
-      <p class="contact-desc">Estoy abierto a oportunidades, colaboraciones o simplemente a hablar de tech. Escríbeme y te respondo lo antes posible.</p>
+      <p class="contact-desc">Estoy abierto a oportunidades, colaboraciones o simplemente a hablar de tech. Escríbeme a <a href="mailto:salva.fuentesmorales@gmail.com" style="color:var(--accent)">salva.fuentesmorales@gmail.com</a> o llámame al <a href="tel:+34629801837" style="color:var(--accent)">629 801 837</a>.</p>
       <form class="contact-form" onsubmit="handleForm(event)">
         <div class="form-row">
           <div class="fg">
             <label>Nombre</label>
-            <input type="text" placeholder="Tu nombre" required>
+            <input type="text" name="nombre" placeholder="Tu nombre" required>
           </div>
           <div class="fg">
             <label>Email</label>
-            <input type="email" placeholder="tu@email.com" required>
+            <input type="email" name="email" placeholder="tu@email.com" required>
           </div>
         </div>
         <div class="fg">
           <label>Asunto</label>
-          <input type="text" placeholder="¿De qué quieres hablar?">
+          <input type="text" name="asunto" placeholder="¿De qué quieres hablar?">
         </div>
         <div class="fg">
           <label>Mensaje</label>
-          <textarea placeholder="Cuéntame..."></textarea>
+          <textarea name="mensaje" placeholder="Cuéntame..."></textarea>
         </div>
         <button type="submit" class="btn btn-fill" style="align-self:flex-start">Enviar mensaje →</button>
       </form>
       <div class="contact-social">
-        <a href="https://github.com" target="_blank" class="soc-link">
+        <a href="https://github.com/salvadorfm" target="_blank" class="soc-link">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
           GitHub
         </a>
-        <a href="mailto:tu@email.com" class="soc-link">
+        <a href="mailto:salva.fuentesmorales@gmail.com" class="soc-link">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
           Email
         </a>
@@ -642,11 +679,15 @@ footer span{color:var(--accent)}
 </section>
 
 <footer>
-  <p>Diseñado y desarrollado por <span>Salvador</span> · 2025 · Alhaurín de la Torre, Málaga</p>
+  <p>Diseñado y desarrollado por <span>Salvador</span> · 2026 · Alhaurín de la Torre, Málaga</p>
 </footer>
 
 <script>
-// Scroll reveal
+// Scroll reveal (solo si el navegador anima; si no, todo queda visible)
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+  document.documentElement.classList.add('js-anim');
+}
+setTimeout(()=>document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible')),2500);
 const observer = new IntersectionObserver((entries)=>{
   entries.forEach(e=>{
     if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}
@@ -657,10 +698,12 @@ document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 // Form handler
 function handleForm(e){
   e.preventDefault();
-  const btn = e.target.querySelector('button');
-  btn.textContent = '✓ Enviado';
-  btn.style.background = '#6ee7b7';
-  setTimeout(()=>{btn.textContent='Enviar mensaje →';btn.style.background='';e.target.reset()},3000);
+  const f = e.target;
+  const asunto = f.asunto.value || 'Contacto desde el portfolio';
+  const cuerpo = f.mensaje.value + '
+
+' + f.nombre.value + ' (' + f.email.value + ')';
+  window.location.href = 'mailto:salva.fuentesmorales@gmail.com?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(cuerpo);
 }
 </script>
 </body>
